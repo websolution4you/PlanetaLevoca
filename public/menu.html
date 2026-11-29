@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -6,7 +6,8 @@
     <title>Menu - Planéta Levoča</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <meta content="denné menu Levoča, jedlá Levoča, reštaurácia menu" name="keywords">
-    <meta content="Denné menu a špeciality v Café Restaurant Planéta Levoča. Aktualizované každý týždeň." name="description">
+    <meta content="Denné menu a špeciality v Café Restaurant Planéta Levoča. Aktualizované každý týždeň."
+        name="description">
 
     <script>
         // Nastav base tag len pre GitHub Pages
@@ -23,7 +24,9 @@
     <!-- Google Web Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600&family=Nunito:wght@600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600&family=Nunito:wght@600;700;800&family=Pacifico&display=swap"
+        rel="stylesheet">
 
     <!-- Icon Font Stylesheet -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
@@ -37,19 +40,28 @@
     <!-- Customized Bootstrap Stylesheet -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
 
-        <!-- Template Stylesheet -->
+    <!-- Template Stylesheet -->
     <link href="css/style.css" rel="stylesheet">
 
     <style>
-        .lang-btn { min-width: 80px; transition: all 0.3s ease; }
-        .lang-btn.active { background-color: #FEA116; color: white; border-color: #FEA116; }
+        .lang-btn {
+            min-width: 80px;
+            transition: all 0.3s ease;
+        }
+
+        .lang-btn.active {
+            background-color: #FEA116;
+            color: white;
+            border-color: #FEA116;
+        }
     </style>
 </head>
 
 <body>
     <div class="container-xxl bg-white p-0">
         <!-- Spinner Start -->
-        <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div id="spinner"
+            class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
             <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
                 <span class="sr-only">Loading...</span>
             </div>
@@ -71,18 +83,24 @@
                         <a href="index.html" class="nav-item nav-link" data-i18n="nav_home">Domov</a>
                         <a href="about.html" class="nav-item nav-link" data-i18n="nav_about">O n&#225;s</a>
                         <a href="gallery.html" class="nav-item nav-link" data-i18n="nav_gallery">Gal&#233;ria</a>
-                        <a href="menu.html" class="nav-item nav-link active" data-i18n="nav_menu">Jed&#225;lny l&#237;stok</a>
-                        <a href="daily-menu.html" class="nav-item nav-link" data-show-lang="sk" data-i18n="nav_daily">Denn&#233; menu</a>
-                        <a href="https://planeta.3-d.sk/" target="_blank" class="nav-item nav-link" data-i18n="nav_3d">3D</a>
+                        <a href="menu.html" class="nav-item nav-link active" data-i18n="nav_menu">Jed&#225;lny
+                            l&#237;stok</a>
+                        <a href="daily-menu.html" class="nav-item nav-link" data-show-lang="sk"
+                            data-i18n="nav_daily">Denn&#233; menu</a>
+                        <a href="https://planeta.3-d.sk/" target="_blank" class="nav-item nav-link"
+                            data-i18n="nav_3d">3D</a>
                         <div class="nav-item dropdown">
                             <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Catering</a>
                             <div class="dropdown-menu m-0">
-                                <a href="catering.html" class="dropdown-item" data-i18n="nav_catering_services">Cateringov&#233; slu&#382;by</a>
-                                <a href="oslavy.html" class="dropdown-item" data-i18n="nav_catering_events">Miesto pre Va&#353;e oslavy</a>
+                                <a href="catering.html" class="dropdown-item"
+                                    data-i18n="nav_catering_services">Cateringov&#233; slu&#382;by</a>
+                                <a href="oslavy.html" class="dropdown-item" data-i18n="nav_catering_events">Miesto pre
+                                    Va&#353;e oslavy</a>
                             </div>
                         </div>
                         <a href="contact.html" class="nav-item nav-link" data-i18n="nav_contact">Kontakt</a>
-                        <a href="https://www.booking.com/Share-yOz3d9" target="_blank" class="nav-item nav-link" data-i18n="nav_accommodation">Ubytovanie</a>
+                        <a href="https://www.booking.com/Share-yOz3d9" target="_blank" class="nav-item nav-link"
+                            data-i18n="nav_accommodation">Ubytovanie</a>
                     </div>
                 </div>
             </nav>
@@ -96,23 +114,32 @@
         <!-- Navbar & Hero End -->
 
 
-                <!-- Menu Start -->
+        <!-- Menu Start -->
         <div class="container-xxl py-5">
             <div class="container">
                 <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
                     <h5 class="section-title ff-secondary text-center text-primary fw-normal mb-3">Jedálny lístok</h5>
                     <div class="d-flex justify-content-center mb-5 gap-2 flex-wrap">
-                        <button class="btn btn-outline-primary lang-btn active" onclick="showLanguage('sk', this)"><img src="https://flagcdn.com/w40/sk.png" alt="SK" style="width:20px" class="me-1"> SK</button>
-                        <button class="btn btn-outline-primary lang-btn" onclick="showLanguage('en', this)"><img src="https://flagcdn.com/w40/gb.png" alt="EN" style="width:20px" class="me-1"> EN</button>
-                        <button class="btn btn-outline-primary lang-btn" onclick="showLanguage('de', this)"><img src="https://flagcdn.com/w40/de.png" alt="DE" style="width:20px" class="me-1"> DE</button>
-                        <button class="btn btn-outline-primary lang-btn" onclick="showLanguage('pl', this)"><img src="https://flagcdn.com/w40/pl.png" alt="PL" style="width:20px" class="me-1"> PL</button>
+                        <button class="btn btn-outline-primary lang-btn active" onclick="showLanguage('sk', this)"><img
+                                src="https://flagcdn.com/w40/sk.png" alt="SK" style="width:20px" class="me-1">
+                            SK</button>
+                        <button class="btn btn-outline-primary lang-btn" onclick="showLanguage('en', this)"><img
+                                src="https://flagcdn.com/w40/gb.png" alt="EN" style="width:20px" class="me-1">
+                            EN</button>
+                        <button class="btn btn-outline-primary lang-btn" onclick="showLanguage('de', this)"><img
+                                src="https://flagcdn.com/w40/de.png" alt="DE" style="width:20px" class="me-1">
+                            DE</button>
+                        <button class="btn btn-outline-primary lang-btn" onclick="showLanguage('pl', this)"><img
+                                src="https://flagcdn.com/w40/pl.png" alt="PL" style="width:20px" class="me-1">
+                            PL</button>
                     </div>
                 </div>
                 <div id="menu-container" class="wow fadeInUp" data-wow-delay="0.1s"></div>
                 <div class="tab-class text-center d-none" id="menu-static">
                     <ul class="nav nav-pills d-inline-flex justify-content-center border-bottom mb-5">
                         <li class="nav-item">
-                            <a class="d-flex align-items-center text-start mx-3 ms-0 pb-3 active" data-bs-toggle="pill" href="#tab-1">
+                            <a class="d-flex align-items-center text-start mx-3 ms-0 pb-3 active" data-bs-toggle="pill"
+                                href="#tab-1">
                                 <i class="fa fa-coffee fa-2x text-primary"></i>
                                 <div class="ps-3">
                                     <small class="text-body">Ranné</small>
@@ -121,7 +148,8 @@
                             </a>
                         </li>
                         <li class="nav-item">
-                            <a class="d-flex align-items-center text-start mx-3 pb-3" data-bs-toggle="pill" href="#tab-2">
+                            <a class="d-flex align-items-center text-start mx-3 pb-3" data-bs-toggle="pill"
+                                href="#tab-2">
                                 <i class="fa fa-bowl-food fa-2x text-primary"></i>
                                 <div class="ps-3">
                                     <small class="text-body">Teplé</small>
@@ -130,7 +158,8 @@
                             </a>
                         </li>
                         <li class="nav-item">
-                            <a class="d-flex align-items-center text-start mx-3 pb-3" data-bs-toggle="pill" href="#tab-3">
+                            <a class="d-flex align-items-center text-start mx-3 pb-3" data-bs-toggle="pill"
+                                href="#tab-3">
                                 <i class="fa fa-utensils fa-2x text-primary"></i>
                                 <div class="ps-3">
                                     <small class="text-body">Hlavné</small>
@@ -139,7 +168,8 @@
                             </a>
                         </li>
                         <li class="nav-item">
-                            <a class="d-flex align-items-center text-start mx-3 pb-3" data-bs-toggle="pill" href="#tab-4">
+                            <a class="d-flex align-items-center text-start mx-3 pb-3" data-bs-toggle="pill"
+                                href="#tab-4">
                                 <i class="fa fa-birthday-cake fa-2x text-primary"></i>
                                 <div class="ps-3">
                                     <small class="text-body">Sladké</small>
@@ -148,7 +178,8 @@
                             </a>
                         </li>
                         <li class="nav-item">
-                            <a class="d-flex align-items-center text-start mx-3 me-0 pb-3" data-bs-toggle="pill" href="#tab-5">
+                            <a class="d-flex align-items-center text-start mx-3 me-0 pb-3" data-bs-toggle="pill"
+                                href="#tab-5">
                                 <i class="fa fa-glass fa-2x text-primary"></i>
                                 <div class="ps-3">
                                     <small class="text-body">Nápoje</small>
@@ -164,9 +195,13 @@
                                     <div class="d-flex align-items-center">
                                         <div class="w-100 d-flex flex-column text-start">
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
-                                                <span>Levočské raňajky <span class="badge bg-primary text-white ms-1 fw-normal" style="font-size: 0.7rem; vertical-align: middle;">REGIONÁLNE!</span></span>
+                                                <span>Levočské raňajky <span
+                                                        class="badge bg-primary text-white ms-1 fw-normal"
+                                                        style="font-size: 0.7rem; vertical-align: middle;">REGIONÁLNE!</span></span>
                                             </h5>
-                                            <small class="fst-italic">30g maslo, 30g eidam syr, 30g bryndza, 50g opečená slaninka, 2 ks chlieb vo vajíčku, 30g údená šunka, 1 ks zemiaková placka, 2 ks chlieb (alergény: 1, 3, 7)</small>
+                                            <small class="fst-italic">30g maslo, 30g eidam syr, 30g bryndza, 50g opečená
+                                                slaninka, 2 ks chlieb vo vajíčku, 30g údená šunka, 1 ks zemiaková
+                                                placka, 2 ks chlieb (alergény: 1, 3, 7)</small>
                                         </div>
                                     </div>
                                 </div>
@@ -176,7 +211,8 @@
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
                                                 <span>Východniarske raňajky</span>
                                             </h5>
-                                            <small class="fst-italic">Naša káva - vaša cigareta (podávame len v časti pre fajčiarov)</small>
+                                            <small class="fst-italic">Naša káva - vaša cigareta (podávame len v časti
+                                                pre fajčiarov)</small>
                                         </div>
                                     </div>
                                 </div>
@@ -186,7 +222,9 @@
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
                                                 <span>Veľké raňajky</span>
                                             </h5>
-                                            <small class="fst-italic">0,2l džús 100%, 30g maslo, 20g džem, 20g med, 30g eidam syr, 30g šunka, praženica z 2 vajíčok, 4 ks chlieb, 1 ks mini croissant (alergény: 1, 3, 7)</small>
+                                            <small class="fst-italic">0,2l džús 100%, 30g maslo, 20g džem, 20g med, 30g
+                                                eidam syr, 30g šunka, praženica z 2 vajíčok, 4 ks chlieb, 1 ks mini
+                                                croissant (alergény: 1, 3, 7)</small>
                                         </div>
                                     </div>
                                 </div>
@@ -196,7 +234,9 @@
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
                                                 <span>Müssli raňajky</span>
                                             </h5>
-                                            <small class="fst-italic">0,2l džús 100%, 30g maslo, 20g džem, 20g med, 130g müssli s jogurtom, praženica z 2 vajíčok, 3 ks chlieb, 130g ovocný šalát, 1 ks mini croissant (alergény: 1, 3, 7)</small>
+                                            <small class="fst-italic">0,2l džús 100%, 30g maslo, 20g džem, 20g med, 130g
+                                                müssli s jogurtom, praženica z 2 vajíčok, 3 ks chlieb, 130g ovocný
+                                                šalát, 1 ks mini croissant (alergény: 1, 3, 7)</small>
                                         </div>
                                     </div>
                                 </div>
@@ -206,7 +246,9 @@
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
                                                 <span>Planéta raňajky</span>
                                             </h5>
-                                            <small class="fst-italic">0,2l džús 100%, 30g maslo, 20g džem, 20g med, 1 toast so šunkou a syrom, praženica z 2 vajíčok, 20g paštéta, 3 ks chlieb, 1 ks mini croissant (alergény: 1, 3, 7)</small>
+                                            <small class="fst-italic">0,2l džús 100%, 30g maslo, 20g džem, 20g med, 1
+                                                toast so šunkou a syrom, praženica z 2 vajíčok, 20g paštéta, 3 ks
+                                                chlieb, 1 ks mini croissant (alergény: 1, 3, 7)</small>
                                         </div>
                                     </div>
                                 </div>
@@ -216,7 +258,8 @@
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
                                                 <span>Malé raňajky</span>
                                             </h5>
-                                            <small class="fst-italic">0,2l džús 100%, 30g maslo, 20g džem, 20g med, 3 ks chlieb, 1 ks mini croissant (alergény: 1, 3, 7)</small>
+                                            <small class="fst-italic">0,2l džús 100%, 30g maslo, 20g džem, 20g med, 3 ks
+                                                chlieb, 1 ks mini croissant (alergény: 1, 3, 7)</small>
                                         </div>
                                     </div>
                                 </div>
@@ -226,7 +269,8 @@
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
                                                 <span>Omeleta so zeleninou a fetou</span>
                                             </h5>
-                                            <small class="fst-italic">150g omeleta z 2 vajec s čerstvou zeleninou, posypaná syrom feta (alergény: 3, 7)</small>
+                                            <small class="fst-italic">150g omeleta z 2 vajec s čerstvou zeleninou,
+                                                posypaná syrom feta (alergény: 3, 7)</small>
                                         </div>
                                     </div>
                                 </div>
@@ -234,7 +278,10 @@
                                     <div class="d-flex align-items-center">
                                         <div class="w-100 d-flex flex-column text-start">
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
-                                                <span>2 ks Spišské párky <span class="badge bg-secondary text-white ms-1 fw-normal" style="font-size: 0.7rem; vertical-align: middle;">DENNÁ PONUKA!</span></span>
+                                                <span>2 ks Spišské párky <span
+                                                        class="badge bg-secondary text-white ms-1 fw-normal"
+                                                        style="font-size: 0.7rem; vertical-align: middle;">DENNÁ
+                                                        PONUKA!</span></span>
                                             </h5>
                                             <small class="fst-italic">s horčicou a chrenom, 2 ks chleba</small>
                                         </div>
@@ -243,7 +290,8 @@
                                 <div class="col-12 text-center mt-5">
                                     <div class="p-3 bg-light rounded-3 d-inline-block">
                                         <p class="mb-0 text-dark fw-bold" style="font-size: 0.9rem;">
-                                            <i class="far fa-clock me-2 text-primary"></i>Raňajky podávame v pracovné dni od 7:30 - 10:30, cez víkendy a sviatky od 9:00 - 12:00
+                                            <i class="far fa-clock me-2 text-primary"></i>Raňajky podávame v pracovné
+                                            dni od 7:30 - 10:30, cez víkendy a sviatky od 9:00 - 12:00
                                         </p>
                                     </div>
                                 </div>
@@ -258,7 +306,8 @@
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
                                                 <span>Domáci kurací vývar s rezancami a mäsom</span>
                                             </h5>
-                                            <small class="fst-italic">0,33 l - domáci kurací vývar s rezancami a mäsom (alergény: 1, 3, 9)</small>
+                                            <small class="fst-italic">0,33 l - domáci kurací vývar s rezancami a mäsom
+                                                (alergény: 1, 3, 9)</small>
                                         </div>
                                     </div>
                                 </div>
@@ -268,7 +317,9 @@
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
                                                 <span>Krémová paradajková s bylinkami</span>
                                             </h5>
-                                            <small class="fst-italic">0,33 l - krémová paradajková polievka s bylinkami (alergény: 1) <span class="text-dark fw-bold">/ + mozzarella 60g (+ 0,80 €)</span></small>
+                                            <small class="fst-italic">0,33 l - krémová paradajková polievka s bylinkami
+                                                (alergény: 1) <span class="text-dark fw-bold">/ + mozzarella 60g (+ 0,80
+                                                    €)</span></small>
                                         </div>
                                     </div>
                                 </div>
@@ -278,7 +329,8 @@
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
                                                 <span>Cesnaková so syrom a krutónmi</span>
                                             </h5>
-                                            <small class="fst-italic">0,33 l - cesnaková polievka so syrom a krutónmi (alergény: 1, 3, 9)</small>
+                                            <small class="fst-italic">0,33 l - cesnaková polievka so syrom a krutónmi
+                                                (alergény: 1, 3, 9)</small>
                                         </div>
                                     </div>
                                 </div>
@@ -292,7 +344,8 @@
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
                                                 <span>Penne Halloumi</span>
                                             </h5>
-                                            <small class="fst-italic">250g - s paradajkovo-bylinkovou omáčkou a grilovaným syrom Halloumi (100g) (alergény: 1, 3, 7)</small>
+                                            <small class="fst-italic">250g - s paradajkovo-bylinkovou omáčkou a
+                                                grilovaným syrom Halloumi (100g) (alergény: 1, 3, 7)</small>
                                         </div>
                                     </div>
                                 </div>
@@ -302,7 +355,8 @@
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
                                                 <span>Penne „Planéta“</span>
                                             </h5>
-                                            <small class="fst-italic">250g - so syrovo-smotanovou omáčkou a grilovaným kuracím mäsom (100g) (alergény: 1, 3, 7)</small>
+                                            <small class="fst-italic">250g - so syrovo-smotanovou omáčkou a grilovaným
+                                                kuracím mäsom (100g) (alergény: 1, 3, 7)</small>
                                         </div>
                                     </div>
                                 </div>
@@ -312,7 +366,8 @@
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
                                                 <span>Špagety aglio e olio</span>
                                             </h5>
-                                            <small class="fst-italic">250g - s olivovým olejom, cesnakom a chilli</small>
+                                            <small class="fst-italic">250g - s olivovým olejom, cesnakom a
+                                                chilli</small>
                                         </div>
                                     </div>
                                 </div>
@@ -322,7 +377,8 @@
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
                                                 <span>Spišský tanier</span>
                                             </h5>
-                                            <small class="fst-italic">350g - bryndzové pirohy, bryndzové halušky, slaninka a kyslá smotana (alergény: 1, 3, 7)</small>
+                                            <small class="fst-italic">350g - bryndzové pirohy, bryndzové halušky,
+                                                slaninka a kyslá smotana (alergény: 1, 3, 7)</small>
                                         </div>
                                     </div>
                                 </div>
@@ -332,7 +388,8 @@
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
                                                 <span>Vyprážaný syr s hranolkami</span>
                                             </h5>
-                                            <small class="fst-italic">100g vyprážaný syr, hranolky (100g), tatárska omáčka a čerstvá zelenina (20g) (alergény: 1, 3, 7)</small>
+                                            <small class="fst-italic">100g vyprážaný syr, hranolky (100g), tatárska
+                                                omáčka a čerstvá zelenina (20g) (alergény: 1, 3, 7)</small>
                                         </div>
                                     </div>
                                 </div>
@@ -342,7 +399,9 @@
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
                                                 <span>Levočské toliare</span>
                                             </h5>
-                                            <small class="fst-italic">200g - grilovaná bravčová panenka prekladaná zemiakovými plackami (120g) a dressingom z kyslej smotany, čerstvá zelenina (alergény: 1, 3, 7)</small>
+                                            <small class="fst-italic">200g - grilovaná bravčová panenka prekladaná
+                                                zemiakovými plackami (120g) a dressingom z kyslej smotany, čerstvá
+                                                zelenina (alergény: 1, 3, 7)</small>
                                         </div>
                                     </div>
                                 </div>
@@ -352,7 +411,8 @@
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
                                                 <span>Bravčové medajlóniky</span>
                                             </h5>
-                                            <small class="fst-italic">200g - s hríbovou omáčkou a opekanými zemiakmi (150g), čerstvá zelenina (alergény: 1, 7)</small>
+                                            <small class="fst-italic">200g - s hríbovou omáčkou a opekanými zemiakmi
+                                                (150g), čerstvá zelenina (alergény: 1, 7)</small>
                                         </div>
                                     </div>
                                 </div>
@@ -362,7 +422,8 @@
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
                                                 <span>Jelení guláš</span>
                                             </h5>
-                                            <small class="fst-italic">150g - s parenou knedľou (120g) alebo pirohami (6 ks), cibuľou a brusnicami (alergény: 1, 3, 7, 9)</small>
+                                            <small class="fst-italic">150g - s parenou knedľou (120g) alebo pirohami (6
+                                                ks), cibuľou a brusnicami (alergény: 1, 3, 7, 9)</small>
                                         </div>
                                     </div>
                                 </div>
@@ -372,7 +433,8 @@
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
                                                 <span>Grilované kuracie krídelká s hranolkami</span>
                                             </h5>
-                                            <small class="fst-italic">6 ks - s hranolkami (100g), zelenina (alergény: 1)</small>
+                                            <small class="fst-italic">6 ks - s hranolkami (100g), zelenina (alergény:
+                                                1)</small>
                                         </div>
                                     </div>
                                 </div>
@@ -382,7 +444,9 @@
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
                                                 <span>Kurací steak</span>
                                             </h5>
-                                            <small class="fst-italic">200g - s bylinkovým maslom a grilovanou zeleninou (100g - cuketa, paprika, šampiňóny, cherry paradajka) (alergény: 7)</small>
+                                            <small class="fst-italic">200g - s bylinkovým maslom a grilovanou zeleninou
+                                                (100g - cuketa, paprika, šampiňóny, cherry paradajka) (alergény:
+                                                7)</small>
                                         </div>
                                     </div>
                                 </div>
@@ -392,7 +456,9 @@
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
                                                 <span>Šalát „Planéta“</span>
                                             </h5>
-                                            <small class="fst-italic">300g - miešaný zeleninový šalát s grilovaným kuracím mäsom, cuketou, brokolicou a cesnakovým toastom (alergény: 1, 3, 7)</small>
+                                            <small class="fst-italic">300g - miešaný zeleninový šalát s grilovaným
+                                                kuracím mäsom, cuketou, brokolicou a cesnakovým toastom (alergény: 1, 3,
+                                                7)</small>
                                         </div>
                                     </div>
                                 </div>
@@ -402,7 +468,8 @@
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
                                                 <span>Sedliacky šalát</span>
                                             </h5>
-                                            <small class="fst-italic">300g - čerstvý miešaný šalát s bryndzou zapečenou v slaninke a cesnakovým toastom (alergény: 1, 3, 7)</small>
+                                            <small class="fst-italic">300g - čerstvý miešaný šalát s bryndzou zapečenou
+                                                v slaninke a cesnakovým toastom (alergény: 1, 3, 7)</small>
                                         </div>
                                     </div>
                                 </div>
@@ -412,7 +479,8 @@
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
                                                 <span>Grécky šalát</span>
                                             </h5>
-                                            <small class="fst-italic">300g - paradajka, uhorka, olivy, cibuľa, oregano, feta syr (alergény: 1, 3, 7, 9)</small>
+                                            <small class="fst-italic">300g - paradajka, uhorka, olivy, cibuľa, oregano,
+                                                feta syr (alergény: 1, 3, 7, 9)</small>
                                         </div>
                                     </div>
                                 </div>
@@ -458,7 +526,8 @@
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
                                                 <span>Jablkový závin so šľahačkou</span>
                                             </h5>
-                                            <small class="fst-italic">170g - jablkový závin so šľahačkou (alergény: 1, 3, 7)</small>
+                                            <small class="fst-italic">170g - jablkový závin so šľahačkou (alergény: 1,
+                                                3, 7)</small>
                                         </div>
                                     </div>
                                 </div>
@@ -478,7 +547,8 @@
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
                                                 <span>Makový závin so šľahačkou</span>
                                             </h5>
-                                            <small class="fst-italic">170g - makový závin so šľahačkou (alergény: 1, 3, 7)</small>
+                                            <small class="fst-italic">170g - makový závin so šľahačkou (alergény: 1, 3,
+                                                7)</small>
                                         </div>
                                     </div>
                                 </div>
@@ -498,7 +568,8 @@
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
                                                 <span>Čerstvý ovocný šalát so šľahačkou</span>
                                             </h5>
-                                            <small class="fst-italic">170g - miešané sezónne ovocie so šľahačkou (alergény: 7)</small>
+                                            <small class="fst-italic">170g - miešané sezónne ovocie so šľahačkou
+                                                (alergény: 7)</small>
                                         </div>
                                     </div>
                                 </div>
@@ -508,7 +579,8 @@
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
                                                 <span>Ruská zmrzlina s horúcim lesným ovocím a šľahačkou</span>
                                             </h5>
-                                            <small class="fst-italic">50g - ruská zmrzlina, horúce lesné ovocie, šľahačka (alergény: 7)</small>
+                                            <small class="fst-italic">50g - ruská zmrzlina, horúce lesné ovocie,
+                                                šľahačka (alergény: 7)</small>
                                         </div>
                                     </div>
                                 </div>
@@ -542,7 +614,8 @@
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
                                                 <span>Cappuccino</span>
                                             </h5>
-                                            <small class="fst-italic">7g kávy, 5cl našľahaného mlieka, 5cl vody (alergény: 7)</small>
+                                            <small class="fst-italic">7g kávy, 5cl našľahaného mlieka, 5cl vody
+                                                (alergény: 7)</small>
                                         </div>
                                     </div>
                                 </div>
@@ -552,7 +625,8 @@
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
                                                 <span>Latte macchiato</span>
                                             </h5>
-                                            <small class="fst-italic">7g kávy, 2dl našľahaného mlieka, 5cl vody (alergény: 7)</small>
+                                            <small class="fst-italic">7g kávy, 2dl našľahaného mlieka, 5cl vody
+                                                (alergény: 7)</small>
                                         </div>
                                     </div>
                                 </div>
@@ -562,7 +636,8 @@
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
                                                 <span>Káva Planéta</span>
                                             </h5>
-                                            <small class="fst-italic">7g kávy, 2cl karamelový sirup, 2cl Bailey's, 20g šľahačky, 5cl vody (alergény: 7)</small>
+                                            <small class="fst-italic">7g kávy, 2cl karamelový sirup, 2cl Bailey's, 20g
+                                                šľahačky, 5cl vody (alergény: 7)</small>
                                         </div>
                                     </div>
                                 </div>
@@ -572,7 +647,8 @@
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
                                                 <span>Čaj podľa ponuky</span>
                                             </h5>
-                                            <small class="fst-italic">1,5g - ovocný, čierny, mätový, harmančekový, zelený, biely, jablko-škorica</small>
+                                            <small class="fst-italic">1,5g - ovocný, čierny, mätový, harmančekový,
+                                                zelený, biely, jablko-škorica</small>
                                         </div>
                                     </div>
                                 </div>
@@ -592,7 +668,8 @@
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
                                                 <span>Horúca čokoláda</span>
                                             </h5>
-                                            <small class="fst-italic">Tmavá alebo biela čokoláda, možnosť s príchuťou karamel/kokos/oriešok/vanilka (alergény: 7)</small>
+                                            <small class="fst-italic">Tmavá alebo biela čokoláda, možnosť s príchuťou
+                                                karamel/kokos/oriešok/vanilka (alergény: 7)</small>
                                         </div>
                                     </div>
                                 </div>
@@ -622,7 +699,8 @@
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
                                                 <span>Džús Rauch</span>
                                             </h5>
-                                            <small class="fst-italic">0,20l - jablko 100%, pomaranč 100%, multivitamín, jahoda</small>
+                                            <small class="fst-italic">0,20l - jablko 100%, pomaranč 100%, multivitamín,
+                                                jahoda</small>
                                         </div>
                                     </div>
                                 </div>
@@ -652,7 +730,8 @@
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
                                                 <span>Virgin Mojito</span>
                                             </h5>
-                                            <small class="fst-italic">0,25l - limetka, mäta, trstinový cukor, sóda, drvený ľad</small>
+                                            <small class="fst-italic">0,25l - limetka, mäta, trstinový cukor, sóda,
+                                                drvený ľad</small>
                                         </div>
                                     </div>
                                 </div>
@@ -662,7 +741,8 @@
                                             <h5 class="d-flex justify-content-between border-bottom pb-2">
                                                 <span>Virgin Colada</span>
                                             </h5>
-                                            <small class="fst-italic">0,25l - ananásový džús, kokosový sirup, smotana, grenadina, ľad (alergény: 7)</small>
+                                            <small class="fst-italic">0,25l - ananásový džús, kokosový sirup, smotana,
+                                                grenadina, ľad (alergény: 7)</small>
                                         </div>
                                     </div>
                                 </div>
@@ -673,9 +753,10 @@
             </div>
         </div>
         <!-- Menu End -->
-        
+
         <!-- Menu Item Modal -->
-        <div class="modal fade" id="menuItemModal" tabindex="-1" aria-labelledby="menuItemModalLabel" aria-hidden="true">
+        <div class="modal fade" id="menuItemModal" tabindex="-1" aria-labelledby="menuItemModalLabel"
+            aria-hidden="true">
             <div class="modal-dialog modal-dialog-centered modal-lg">
                 <div class="modal-content">
                     <div class="modal-header">
@@ -685,7 +766,8 @@
                     <div class="modal-body">
                         <div class="row">
                             <div class="col-md-5">
-                                <img id="modalItemImage" src="" alt="" class="img-fluid rounded w-100" style="max-height: 300px; object-fit: cover;">
+                                <img id="modalItemImage" src="" alt="" class="img-fluid rounded w-100"
+                                    style="max-height: 300px; object-fit: cover;">
                             </div>
                             <div class="col-md-7">
                                 <h4 id="modalItemTitle" class="mb-3"></h4>
@@ -717,27 +799,42 @@
                     </div>
                     <div class="col-lg-3 col-md-6">
                         <h4 class="section-title ff-secondary text-start text-primary fw-normal mb-4">Kontakt</h4>
-                        <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>Námestie Majstra Pavla 26, 054 01 Levoča</p>
+                        <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>Námestie Majstra Pavla 26, 054 01
+                            Levoča</p>
                         <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>053/451 21 00</p>
                         <p class="mb-2"><i class="fa fa-envelope me-3"></i>milan1970@centrum.sk</p>
                         <div class="d-flex pt-2">
-                            <a class="btn btn-outline-light btn-social" href="https://www.facebook.com/PlanetaLevoca" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-outline-light btn-social" href="https://www.facebook.com/cateringlevoca"
+                                target="_blank"><i class="fab fa-facebook-f"></i></a>
                         </div>
                     </div>
                     <div class="col-lg-3 col-md-6">
-                        <h4 class="section-title ff-secondary text-start text-primary fw-normal mb-4">Otváracie hodiny</h4>
-                                                <h5 class="text-light fw-normal">1. september - 31. máj</h5>
-                        <p>Po-Pia: 7:30 - 18:00<br>So-Ne: 9:00 - 18:00</p>
-                        <h5 class="text-light fw-normal">1. jún - 31. august</h5>
-                        <p>Po-Pia: 7:30 - 19:00<br>So-Ne: 9:00 - 19:00</p>
+                        <h4 class="section-title ff-secondary text-start text-primary fw-normal mb-4"
+                            data-i18n="footer_hours">Otváracie hodiny</h4>
+                        <h5 class="text-light fw-normal" data-i18n="footer_hours_winter">1. september - 31. máj</h5>
+                        <p class="mb-2" data-i18n="footer_hours_winter_time">Po-Pia: 7:30 - 18:00 | So-Ne: 9:00 - 18:00
+                        </p>
+                        <h5 class="text-light fw-normal" data-i18n="footer_hours_summer">1. jún - 31. august</h5>
+                        <p class="mb-2" data-i18n="footer_hours_summer_time">Po-Pia: 7:30 - 19:00 | So-Ne: 9:00 - 19:00
+                        </p>
+                        <h5 class="text-light fw-normal" data-i18n="footer_hours_dec_feb">1. december - 28. február
+                            (zimné obdobie)</h5>
+                        <p class="mb-2" data-i18n="footer_hours_dec_feb_time">Po-Pia: 7:30 - 17:00 | So-Ne: 9:00 - 18:00
+                        </p>
+                        <p class="mb-1 text-primary" style="font-size: 0.85rem;" data-i18n="footer_kitchen_note">*
+                            Kuchyňa sa zatvára hodinu pred záverečnou.</p>
+                        <p class="mb-0 text-white-50 fst-italic" style="font-size: 0.78rem; line-height: 1.35;"
+                            data-i18n="footer_groups_note">Po telefonickej objednávke vopred pre skupiny otvoríme aj
+                            mimo otváracích hodín.</p>
                     </div>
                     <div class="col-lg-3 col-md-6">
                         <h4 class="section-title ff-secondary text-start text-primary fw-normal mb-4">Novinky</h4>
                         <p>Sledujte nás na Facebooku pre aktuálne denné menu a novinky.</p>
                         <div class="d-flex pt-2">
-                            <a class="btn btn-primary" href="https://www.facebook.com/PlanetaLevoca" target="_blank">
-                                <i class="fab fa-facebook-f me-2"></i>Facebook
-                            </a>
+                                <a class="btn btn-primary" href="https://www.facebook.com/cateringlevoca"
+                                    target="_blank">
+                                    <i class="fab fa-facebook-f me-2"></i>Facebook
+                                </a>
                         </div>
                     </div>
                 </div>
@@ -746,7 +843,9 @@
                 <div class="copyright">
                     <div class="row">
                         <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
-                            &copy; <a class="border-bottom" href="index.html">Planéta Levoča</a>, Všetky práva vyhradené. <small>Design by <a href="https://teliolabs.sk" target="_blank" class="text-primary">TelioLabs.sk</a></small>
+                            &copy; <a class="border-bottom" href="index.html">Planéta Levoča</a>, Všetky práva
+                            vyhradené. <small>Design by <a href="https://teliolabs.sk" target="_blank"
+                                    class="text-primary">TelioLabs.sk</a></small>
                         </div>
                         <div class="col-md-6 text-center text-md-end">
                             <div class="footer-menu">
@@ -779,7 +878,7 @@
     <script src="lib/tempusdominus/js/moment-timezone.min.js"></script>
     <script src="lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
 
-        <!-- Template Javascript -->
+    <!-- Template Javascript -->
     <script src="js/main.js"></script>
     <!-- i18n -->
     <script src="js/i18n.js"></script>
@@ -806,11 +905,11 @@
             }
 
             const tabs = [
-                { id: 1, icon: 'fa-coffee', items: [ri(t.items.levocske_ranajky,t.badges.regional),ri(t.items.vychodniarske_ranajky),ri(t.items.velke_ranajky),ri(t.items.mussli_ranajky),ri(t.items.planeta_ranajky),ri(t.items.male_ranajky),ri(t.items.omeleta),ri(t.items.parky,t.badges.daily),'<div class="col-12 text-center mt-5"><div class="p-3 bg-light rounded-3 d-inline-block"><p class="mb-0 text-dark fw-bold" style="font-size:0.9rem"><i class="far fa-clock me-2 text-primary"></i>' + t.info.breakfast_time + '</p></div></div>'] },
-                { id: 2, icon: 'fa-bowl-food', items: [ri(t.items.vyvar),ri(t.items.paradajkova),ri(t.items.cesnakova)] },
-                { id: 3, icon: 'fa-utensils', items: [ri(t.items.penne_halloumi),ri(t.items.penne_planeta),ri(t.items.spagety),ri(t.items.spissky_tanier),ri(t.items.syr),ri(t.items.toliare),ri(t.items.medajloniky),ri(t.items.gulas),ri(t.items.kridelka),ri(t.items.steak),ri(t.items.salat_planeta),ri(t.items.salat_sedliacky),ri(t.items.salat_grecky)] },
-                { id: 4, icon: 'fa-birthday-cake', items: [ri(t.items.torta,t.info.vitrina),ri(t.items.torta_slahacka,t.info.vitrina),ri(t.items.zavin_jablko),ri(t.items.zavin_jablko_sl),ri(t.items.zavin_mak),ri(t.items.zavin_mak_sl),ri(t.items.ovocny_salat),ri(t.items.ovocny_salat_sl),ri(t.items.zmrzlina)] },
-                { id: 5, icon: 'fa-glass', items: [ri(t.items.espresso),ri(t.items.doppio),ri(t.items.cappuccino),ri(t.items.latte),ri(t.items.kava_planeta),ri(t.items.caj),ri(t.items.caj_zazvor),ri(t.items.cokolada),ri(t.items.vino),ri(t.items.kofola),ri(t.items.dzus_rauch),ri(t.items.cocacola),ri(t.items.mineralka),ri(t.items.mojito),ri(t.items.colada)] }
+                { id: 1, icon: 'fa-coffee', items: [ri(t.items.levocske_ranajky, t.badges.regional), ri(t.items.vychodniarske_ranajky), ri(t.items.velke_ranajky), ri(t.items.mussli_ranajky), ri(t.items.planeta_ranajky), ri(t.items.male_ranajky), ri(t.items.omeleta), ri(t.items.parky, t.badges.daily), '<div class="col-12 text-center mt-5"><div class="p-3 bg-light rounded-3 d-inline-block"><p class="mb-0 text-dark fw-bold" style="font-size:0.9rem"><i class="far fa-clock me-2 text-primary"></i>' + t.info.breakfast_time + '</p></div></div>'] },
+                { id: 2, icon: 'fa-bowl-food', items: [ri(t.items.vyvar), ri(t.items.paradajkova), ri(t.items.cesnakova)] },
+                { id: 3, icon: 'fa-utensils', items: [ri(t.items.penne_halloumi), ri(t.items.penne_planeta), ri(t.items.spagety), ri(t.items.spissky_tanier), ri(t.items.syr), ri(t.items.toliare), ri(t.items.medajloniky), ri(t.items.gulas), ri(t.items.kridelka), ri(t.items.steak), ri(t.items.salat_planeta), ri(t.items.salat_sedliacky), ri(t.items.salat_grecky)] },
+                { id: 4, icon: 'fa-birthday-cake', items: [ri(t.items.torta, t.info.vitrina), ri(t.items.torta_slahacka, t.info.vitrina), ri(t.items.zavin_jablko), ri(t.items.zavin_jablko_sl), ri(t.items.zavin_mak), ri(t.items.zavin_mak_sl), ri(t.items.ovocny_salat), ri(t.items.ovocny_salat_sl), ri(t.items.zmrzlina)] },
+                { id: 5, icon: 'fa-glass', items: [ri(t.items.espresso), ri(t.items.doppio), ri(t.items.cappuccino), ri(t.items.latte), ri(t.items.kava_planeta), ri(t.items.caj), ri(t.items.caj_zazvor), ri(t.items.cokolada), ri(t.items.vino), ri(t.items.kofola), ri(t.items.dzus_rauch), ri(t.items.cocacola), ri(t.items.mineralka), ri(t.items.mojito), ri(t.items.colada)] }
             ];
             const tabNames = [t.tabs.tab1, t.tabs.tab2, t.tabs.tab3, t.tabs.tab4, t.tabs.tab5];
 
@@ -829,7 +928,7 @@
             c.innerHTML = '<div class="tab-class text-center">' + navHtml + contentHtml + '</div>';
         }
 
-                function showLanguage(lang, btn) {
+        function showLanguage(lang, btn) {
             renderMenu(lang);
             document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
             btn.classList.add('active');
@@ -854,7 +953,7 @@
             });
         }
 
-        document.addEventListener('DOMContentLoaded', function() {
+        document.addEventListener('DOMContentLoaded', function () {
             // Načítaj jazyk z localStorage (synchronizácia s globálnym prepínačom)
             const savedLang = localStorage.getItem('planeta_lang') || 'sk';
             renderMenu(savedLang);
@@ -870,7 +969,7 @@
     </script>
     <!-- Menu Item Modal Script -->
     <script>
-        document.addEventListener('DOMContentLoaded', function() {
+        document.addEventListener('DOMContentLoaded', function () {
             // Automatické odscrolovanie na začiatok menu na mobilných zariadeniach
             if (window.innerWidth <= 768) {
                 setTimeout(() => {
@@ -897,23 +996,23 @@
                 }
             `;
             document.head.appendChild(style);
-            
+
             // Zachytiť kliky na menu položky - hľadáme všetky divy s menu položkami
-            document.querySelectorAll('.tab-content .d-flex.align-items-center').forEach(function(item) {
-                item.addEventListener('click', function(e) {
+            document.querySelectorAll('.tab-content .d-flex.align-items-center').forEach(function (item) {
+                item.addEventListener('click', function (e) {
                     // Získať dáta z HTML štruktúry
                     const titleElement = this.querySelector('h5 span:first-child');
                     const priceElement = this.querySelector('.text-primary');
                     const descriptionElement = this.querySelector('small.fst-italic');
                     const imageElement = this.querySelector('img');
-                    
+
                     if (titleElement && priceElement && descriptionElement && imageElement) {
                         const title = titleElement.textContent.trim();
                         const price = priceElement.textContent.trim();
                         const description = descriptionElement.textContent.trim();
                         const image = imageElement.src;
                         const alt = imageElement.alt;
-                        
+
                         // Nastaviť obsah modalu
                         document.getElementById('menuItemModalLabel').textContent = title;
                         document.getElementById('modalItemTitle').textContent = title;
@@ -921,7 +1020,7 @@
                         document.getElementById('modalItemDescription').textContent = description;
                         document.getElementById('modalItemImage').src = image;
                         document.getElementById('modalItemImage').alt = alt || title;
-                        
+
                         // Otvoriť modal
                         const modal = new bootstrap.Modal(document.getElementById('menuItemModal'));
                         modal.show();
@@ -933,4 +1032,3 @@
 </body>
 
 </html>
-

@@ -154,11 +154,69 @@
 
 /*** Hero Header ***/
 .hero-header {
+    position: relative;
     background: linear-gradient(rgba(15, 23, 43, .7), rgba(15, 23, 43, .7)), url(../img/levoca.jpg);
     background-position: center center;
     background-repeat: no-repeat;
     background-size: cover;
     filter: brightness(1.2);
+}
+
+/*** Pet Friendly Watermark Seal ***/
+.hero-cta-row {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.pet-friendly-watermark {
+    width: 165px;
+    height: 165px;
+    margin-top: 4px;
+    margin-bottom: -55px;
+    transform: rotate(-10deg);
+    pointer-events: none;
+    z-index: 2;
+    opacity: 0.52;
+    filter: drop-shadow(0 4px 14px rgba(0, 0, 0, 0.35));
+    user-select: none;
+    flex-shrink: 0;
+}
+
+.pet-friendly-watermark svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+@media (max-width: 991.98px) {
+    .hero-cta-row {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 14px;
+    }
+
+    .pet-friendly-watermark {
+        width: 145px;
+        height: 145px;
+        margin-top: 4px;
+        margin-bottom: -10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-cta-row {
+        gap: 12px;
+    }
+
+    .pet-friendly-watermark {
+        width: 130px;
+        height: 130px;
+        margin-top: 2px;
+        margin-bottom: 0;
+    }
 }
 
 .hero-header img {
@@ -197,6 +255,53 @@
 
 
 /*** Section Title ***/
+.team-quote-box {
+    max-width: 780px;
+    padding: 26px 36px;
+    background: linear-gradient(135deg, rgba(254, 161, 22, 0.06) 0%, rgba(254, 161, 22, 0.12) 100%);
+    border: 1px solid rgba(254, 161, 22, 0.30);
+    border-left: 4px solid var(--primary);
+    border-right: 4px solid var(--primary);
+    border-radius: 12px;
+    box-shadow: 0 8px 28px rgba(254, 161, 22, 0.08);
+    position: relative;
+}
+
+.team-quote-icon {
+    font-size: 1.35rem;
+    color: var(--primary);
+    opacity: 0.45;
+    display: block;
+}
+
+.team-quote-text {
+    font-family: 'Nunito', sans-serif;
+    font-size: 1.35rem;
+    font-weight: 700;
+    font-style: italic;
+    color: var(--dark);
+    letter-spacing: 0.2px;
+}
+
+.team-quote-author {
+    font-size: 1.15rem;
+    display: inline-block;
+}
+
+@media (max-width: 575.98px) {
+    .team-quote-box {
+        padding: 20px 20px;
+    }
+
+    .team-quote-text {
+        font-size: 1.12rem;
+    }
+
+    .team-quote-author {
+        font-size: 1.05rem;
+    }
+}
+
 .section-title {
     position: relative;
     display: inline-block;
