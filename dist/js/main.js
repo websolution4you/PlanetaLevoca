@@ -153,9 +153,10 @@
                 'backdrop-filter: blur(5px);' +
                 '-webkit-backdrop-filter: blur(5px);' +
                 'display: flex;' +
-                'align-items: center;' +
+                'align-items: flex-start;' +
                 'justify-content: center;' +
-                'padding: 22px;' +
+                'overflow-y: auto;' +
+                'padding: 24px 18px;' +
                 'opacity: 0;' +
                 'visibility: hidden;' +
                 'transition: opacity 0.28s ease, visibility 0.28s ease;' +
@@ -166,8 +167,9 @@
             '}' +
             '.xmas-poster-dialog {' +
                 'position: relative;' +
-                'width: min(520px, 100%, calc((100vh - 48px) * 0.707));' +
-                'width: min(520px, 100%, calc((100dvh - 48px) * 0.707));' +
+                'width: min(660px, 88vw);' +
+                'margin: auto;' +
+                'flex-shrink: 0;' +
                 'line-height: 0;' +
                 'transform: scale(0.95);' +
                 'transition: transform 0.28s ease;' +
@@ -211,7 +213,7 @@
                 'transform: scale(1.07);' +
             '}' +
             '@media (max-width: 640px) {' +
-                '#xmasPosterOverlay { padding: 14px; }' +
+                '#xmasPosterOverlay { padding: 14px; align-items: center; overflow-y: hidden; }' +
                 '.xmas-poster-dialog {' +
                     'width: min(100%, calc((100vh - 32px) * 0.707));' +
                     'width: min(100%, calc((100dvh - 32px) * 0.707));' +
